@@ -26,6 +26,7 @@ I also like using AI and uncovering its true stupidity! ;)
 ### I like to base my coding on AI whether its tools to allow it to be used more effectively, or run more effectively.
 #### Run:
 [Remora](https://github.com/Psipheron/Remora) - A tool to optimize MoEs that use RNNs as experts, or just RNNs in general.
-[Ionic]([Remora](https://github.com/Psipheron/Ionic-Compiler) - A self-hosting bootstrapped language built for hosting AI on smaller chips or ones with discrete memory pools to give the developer more control where data is stored.
+[Ionic](https://github.com/Psipheron/Ionic-Compiler) - A self-hosting bootstrapped language built for hosting AI on smaller chips or ones with discrete memory pools to give the developer more control where data is stored.
 #### Use:
-[Marlin]([Remora](https://github.com/Psipheron/marlin) - An all-in one TUI built for agentic coding.
+[Marlin](https://github.com/Psipheron/marlin) - An all-in one TUI built for agentic coding.
+[Cod](https://github.com/Psipheron/Cod) - A multiplatform desktop app built to increase productivity via coding, email and calendar management tools, as well as research.
