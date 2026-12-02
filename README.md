@@ -23,7 +23,9 @@ I also like using AI and uncovering its true stupidity! ;)
 
 ### Languages that the AI I use sometimes knows:
  ㅤ*
-
-### I make sofishicated things!
-This is a place of puns and wise sayings. If you don't like those, well then... you should probably leave. Or you can try being flexible and accepting that the things you don't like can be part of life. The bamboo that bends is stronger than the oak that resists.
-  
+### I like to base my coding on AI whether its tools to allow it to be used more effectively, or run more effectively.
+#### Run:
+[Remora](https://github.com/Psipheron/Remora) - A tool to optimize MoEs that use RNNs as experts, or just RNNs in general.
+[Ionic]([Remora](https://github.com/Psipheron/Ionic-Compiler) - A self-hosting bootstrapped language built for hosting AI on smaller chips or ones with discrete memory pools to give the developer more control where data is stored.
+#### Use:
+[Marlin]([Remora](https://github.com/Psipheron/marlin) - An all-in one TUI built for agentic coding.
